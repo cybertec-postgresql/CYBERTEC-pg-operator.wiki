@@ -1,4 +1,9 @@
 1. Overview
 2. How to Use
-* Installation
-* Tutorials
+   a. Installation
+   b. Tutorials
+3. Architecture
+4. References
+   a. CRD
+   b. Operator-Configuration
+5. Release Notes
