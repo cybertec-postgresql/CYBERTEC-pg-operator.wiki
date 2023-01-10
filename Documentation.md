@@ -9,10 +9,10 @@
 5. Release Notes
 
 
-* Abakus
+1. Abakus
     *absolut
-* Bananen
-    1. bitter
-    2. blumig
-    3. brennend
-* Clever
+2. Bananen
+    * bitter
+    * blumig
+    * brennend
+3. Clever
