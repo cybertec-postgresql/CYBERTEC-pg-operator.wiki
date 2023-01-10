@@ -4,6 +4,8 @@
    b. Tutorials
 3. Architecture
 4. References\n
+1. Nummerierter Punkt 1
+       a. eingerückter nummerierter Punkt   
    > a. CRD
    b. Operator-Configuration
 5. Release Notes
