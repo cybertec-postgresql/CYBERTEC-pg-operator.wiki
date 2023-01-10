@@ -4,6 +4,6 @@
    b. Tutorials
 3. Architecture
 4. References
-   a. CRD
+   > a. CRD
    b. Operator-Configuration
 5. Release Notes
