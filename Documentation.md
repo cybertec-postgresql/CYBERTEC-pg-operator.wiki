@@ -7,3 +7,12 @@
    > a. CRD
    b. Operator-Configuration
 5. Release Notes
+
+
+* Abakus
+    *absolut
+* Bananen
+    1. bitter
+    2. blumig
+    3. brennend
+* Clever
